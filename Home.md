@@ -7,6 +7,6 @@ then open up NEW ENEMIES UI
 ![image](https://github.com/user-attachments/assets/7e17717a-24ec-4d73-9070-df7dff964469)
 Mines: Disable Peto
 Special: Disable the following X
-![image](https://github.com/user-attachments/assets/115af366-fd27-4ea9-b577-1ecf77e931ea)
+![image](https://github.com/user-attachments/assets/98c3c742-ce20-40bd-b1e3-4e99527f4f0b)
 
 
